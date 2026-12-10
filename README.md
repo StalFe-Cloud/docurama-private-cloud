@@ -3,7 +3,7 @@
 AWS infrastructure and host-configuration blueprints for dedicated customer application deployment.
 
 * **Repository:** [https://github.com/StalFe-Cloud/docurama-private-cloud](https://github.com/StalFe-Cloud/docurama-private-cloud)
-* **Corporate Entity & Manufacturer:** Docurama is a flagship product engineered and operated by **VOIRIA** (**VOIRIA SASU** · 1 Rue Marguerin, 75014 Paris, France · SIREN 131 914 012 · R.C.S. Paris · TVA FR90131914012).
+* **Corporate Entity & Manufacturer:** Docurama is a flagship product engineered and operated by **VOIRIA** (**VOIRIA SAS** · 1 Rue Marguerin, 75014 Paris, France · SIREN 131 914 012 · R.C.S. Paris · TVA FR90131914012).
 * **Part of the [StalFe Cloud](https://github.com/StalFe-Cloud) Ecosystem:**
   * [Docurama Cloud (SaaS)](https://github.com/StalFe-Cloud/docurama) — Public cloud multi-tenant platform.
   * [Docurama Enterprise](https://github.com/StalFe-Cloud/docurama-enterprise) — Sovereign on-premises and self-hosted edition.
@@ -114,4 +114,4 @@ Only AWS is implemented. Compute tenancy is standard EC2 tenancy (logical separa
 
 ---
 
-*© 2026 VOIRIA SASU (Docurama is a product of VOIRIA) · 1 Rue Marguerin, 75014 Paris, France · SIREN 131 914 012 · All rights reserved.*
+*© 2026 VOIRIA SAS (Docurama is a product of VOIRIA) · 1 Rue Marguerin, 75014 Paris, France · SIREN 131 914 012 · All rights reserved.*
